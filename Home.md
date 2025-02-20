@@ -1,10 +1,5 @@
 ## Aplicación móvil para la  gestión y planificación financiera personal a corto plazo
 
-| Integrantes | Correo | Rol |
-| - | - | - |
-| Manuel Pinzón Hernández | mpinzonh1@ucentral.edu.co | Desarrollador |
-| Alexander Forero Consuegra | aforeroc5@ucentral.edu.co | Desarrollador |
-
 #### Descripción General del Aplicativo - FinazApp
 
 FinazApp es una aplicación móvil diseñada para la gestión y planificación financiera personal a corto plazo. Su objetivo principal es ayudar a los usuarios a organizar sus ingresos y gastos de manera efectiva, proporcionando herramientas para mejorar la toma de decisiones financieras y fomentar hábitos de ahorro.
@@ -28,3 +23,8 @@ El aplicativo se desarrolla bajo la metodología ágil Scrum y está construido 
 A diferencia de otras aplicaciones financieras en la nube, FinazApp prioriza la privacidad y seguridad de los datos al almacenarlos en el dispositivo del usuario. Esto lo convierte en una alternativa ideal para quienes buscan control total sobre su información sin depender de terceros.
 
 En resumen, FinazApp es una herramienta intuitiva, segura y eficiente que busca empoderar a los usuarios en la administración de sus finanzas personales.
+
+| Integrantes | Correo | Rol |
+| - | - | - |
+| Manuel Pinzón Hernández | mpinzonh1@ucentral.edu.co | Desarrollador |
+| Alexander Forero Consuegra | aforeroc5@ucentral.edu.co | Desarrollador |
