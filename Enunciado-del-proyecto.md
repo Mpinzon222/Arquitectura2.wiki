@@ -1,4 +1,3 @@
-
 El aplicativo se desarrolla bajo la metodología ágil Scrum y está construido en [Introducir lenguaje] para el almacenamiento local de datos. Su arquitectura MVVM (Model-View-ViewModel) permite una mayor escalabilidad, mantenibilidad y facilidad para futuras mejoras.
 
 #### Características principales:
